@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#000000"><title>Guanyin Blessings</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="experience" data-scene="idle">
+  <canvas id="particles" aria-hidden="true"></canvas>
+  
+  <video id="smoke" src="assets/smoke-white.mp4" muted playsinline preload="auto" aria-hidden="true"></video>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="brand" aria-label="观音祈福 Guanyin Blessings"><div class="calligraphy" aria-hidden="true"><img src="assets/title-0.png" alt=""><img src="assets/title-1.png" alt=""><img src="assets/title-2.png" alt=""><img src="assets/title-3.png" alt=""></div><span class="brand-en">GUANYIN BLESSINGS</span></header>
+  <div class="topline" aria-hidden="true"><span id="chapter"></span><span class="rule"></span><span id="stepnum"></span></div>
+  <section id="visual" class="visual" aria-label="Ritual visualization"></section>
+  <section id="panel" class="panel" aria-live="polite"></section>
+  <div id="footer" class="footer"><span class="status-dot"></span><span id="hint"></span></div>
+  <div id="model-tools"><button id="model-toggle" type="button">Model settings</button><div id="model-settings" hidden><label class="file-label">Import GLB <input id="model-file" type="file" accept=".glb"></label><label>Orientation <select id="model-axis"><option value="original">Original Guanyin</option><option value="standard">Standard Y-up</option><option value="zup">Z-up</option><option value="zdown">−Z-up</option></select></label><label>Rotate <input id="model-yaw" type="range" min="-180" max="180" step="1" value="180"></label><label>Elevation <input id="model-elev" type="range" min="-25" max="25" step="1" value="0"></label><label>Surface visibility <input id="model-solid" type="range" min="0" max="1" step=".05" value=".38"></label><button id="model-reset" type="button">Reset view</button><p id="model-status" role="status">Choose your original GLB.</p></div></div><div id="glnotice" hidden>Choose your GLB in Model settings.</div>
+</main>
+<script src="settings.js"></script>
+</body></html>
